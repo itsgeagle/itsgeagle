@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Aaryan Mehta's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Commits  (last year) : 3340, Total PRs: 367, Total Issues: 81, Contributed to (last year): 24</desc>
+        <desc id="descId">Total Commits  (last year) : 3334, Total PRs: 367, Total Issues: 81, Contributed to (last year): 24</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 77.52347048384235;
+        stroke-dashoffset: 77.5235373154545;
       }
     }
   
